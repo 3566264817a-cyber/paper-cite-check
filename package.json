@@ -1,0 +1,49 @@
+{
+  "name": "paper-cite-check",
+  "version": "1.0.0",
+  "description": "PaperCiteCheck 论文假引文与撤稿照妖镜：5 秒揪出 AI 捏造参考文献、作者/年份/DOI 错配与已撤稿高危论文（100% 开放元数据合规）",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:ci": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "cli": "node cli/cite-check.mjs"
+  },
+  "keywords": [
+    "citation-checker",
+    "hallucination-detection",
+    "retraction-watch",
+    "crossref",
+    "openalex",
+    "bibtex",
+    "gbt7714",
+    "academic-integrity"
+  ],
+  "author": "3566264817a-cyber",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "lucide-react": "^1.86.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "bin": {
+    "cite-check": "./cli/cite-check.mjs"
+  }
+}

@@ -1,0 +1,11 @@
+# 毕业论文参考文献初稿（高分子复合材料与二维纳米材料方向）
+
+[1] FLORY P J. Thermodynamics of High Polymer Solutions[J]. The Journal of Chemical Physics, 1942, 10(1): 51-61. DOI: 10.1063/1.1723621.
+[2] DE GENNES P G. Reptation of a Polymer Chain in the Presence of Fixed Obstacles[J]. The Journal of Chemical Physics, 1971, 55(2): 572-579. DOI: 10.1063/1.1675789.
+[3] K. S. Novoselov, A. K. Geim, S. V. Morozov, et al., "Electric Field Effect in Atomically Thin Carbon Films," Science, vol. 306, no. 5696, pp. 666-669, 2004. doi: 10.1126/science.1102896.
+[4] A. K. Geim and K. S. Novoselov, "The rise of graphene," Nature Materials, vol. 6, no. 3, pp. 183-191, 2007. doi: 10.1038/nmat1849.
+[5] M. Naguib, M. Kurtoglu, V. Presser, et al., "Two-Dimensional Nanocrystals Produced by Exfoliation of Ti3AlC2," Advanced Materials, vol. 23, no. 37, pp. 4248-4253, 2011. doi: 10.1002/adma.201102306.
+[6] DASENBROCK-GAMMON N, SNIDER E, MCBRIDE R, et al. Evidence of near-ambient superconductivity in a N-doped lutetium hydride[J]. Nature, 2023, 615: 244-250. DOI: 10.1038/s41586-023-05742-0.
+[7] L. Chen, Y. Zhao, and M. K. Anderson, "Generalized Gradient Approximation Made Simple," Physical Review Letters, vol. 77, no. 18, pp. 3865-3868, 2004. doi: 10.1103/PhysRevLett.77.3865.
+[8] ZHANG W, LIU H, WANG Q. Quantum-Informed Hyper-Entangled Self-Evolving MXene Polymer Nanocomposites for Room-Temperature Super-Toughness[J]. Macromolecules, 2024, 57(14): 6812-6825. DOI: 10.1021/acs.macromol.2024.99412.
+[9] H. Tanaka, R. S. Miller, and J. Xu, "Autonomous Foundation Neural Scaling Laws for Ultra-High-Entropy Graphene-Polymer Interfaces," Nature Materials, vol. 24, pp. 1024-1035, 2025. doi: 10.1038/s41563-025-88412-x.
